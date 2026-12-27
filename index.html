@@ -85,6 +85,18 @@ figure svg{display:block;width:100%;height:360px}
 .more{display:flex;flex-wrap:wrap;gap:0 32px;font-weight:700}
 .more a{padding:10px 0}
 
+.tabs{gap:0 28px;margin-bottom:28px}
+.tabs a{font-size:17px;color:var(--soft)}
+.tabs a[aria-current]{color:var(--ink)}
+.view.sub{margin-top:0;margin-bottom:auto;align-self:start}
+@media(max-width:480px){.tabs{gap:0 18px}.tabs a{font-size:16px}}
+.works{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:0 56px}
+.works .item{padding:12px 0 14px}
+.works .item a{font-size:18px;line-height:1.35}
+.works .item p{font-size:16px;color:var(--soft)}
+#publications .intro,#interviews .intro,#talks .intro{margin-bottom:22px}
+#interviews .item a,#talks .item a{font-size:21px}
+
 footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 48px;padding-block:10px 20px;line-height:1.45}
 footer p:first-child{flex:1 1 460px;max-width:58em}
 @media(max-width:600px){body{font-size:18px}figure svg{height:280px}}
@@ -193,7 +205,8 @@ footer p:first-child{flex:1 1 460px;max-width:58em}
 </div>
 </section>
 
-<section class="view" id="about">
+<section class="view sub" id="about">
+<nav class="tabs" aria-label="About me"><a href="#about" aria-current="page">My story</a><a href="#publications">Publications</a><a href="#interviews">Interviews</a><a href="#talks">Talks</a></nav>
 <div class="two">
 <img class="me" src="portrait.jpg" width="1100" height="1100" alt="Impressionist-style portrait of Dr Marcus Hawkins">
 <div class="bio stack">
@@ -206,6 +219,46 @@ footer p:first-child{flex:1 1 460px;max-width:58em}
 </div>
 </section>
 
+<section class="view sub" id="publications">
+<nav class="tabs" aria-label="About me"><a href="#about">My story</a><a href="#publications" aria-current="page">Publications</a><a href="#interviews">Interviews</a><a href="#talks">Talks</a></nav>
+<h1 tabindex="-1">Publications</h1>
+<p class="intro">Peer-reviewed research, commentaries and letters. Each title opens the paper.</p>
+<div class="works">
+<div class="item"><a href="https://doi.org/10.3390/nu17243953" target="_blank" rel="noopener">Carbohydrate reduction and a holistic model of care in diabetes management: insights from a retrospective multi-year audit in New Zealand</a><p>Zinn, Campbell, Fraser, Davies, Hawkins and others. <i>Nutrients</i>, 2025</p></div>
+<div class="item"><a href="https://doi.org/10.1155/jdr/4843889" target="_blank" rel="noopener">Redefining diabetes care: evaluating the impact of a carbohydrate-reduction, health coach approach model in New Zealand</a><p>Zinn, Campbell, Po, Sa’ulilo, Fraser, Davies, Hawkins and others. <i>Journal of Diabetes Research</i>, 2024</p></div>
+<div class="item"><a href="https://doi.org/10.1071/HC24011" target="_blank" rel="noopener">New Zealand’s slow uptake of carbohydrate-reduction in type 2 diabetes management</a><p>Hawkins and Zinn. <i>Journal of Primary Health Care</i>, 2024</p></div>
+<div class="item"><a href="https://doi.org/10.4102/jmh.v6i1.86" target="_blank" rel="noopener">The application of carbohydrate-reduction in general practice: a medical audit</a><p>Hawkins, Zinn and Delon. <i>Journal of Metabolic Health</i>, 2023</p></div>
+<div class="item"><a href="https://doi.org/10.26635/6965.5890" target="_blank" rel="noopener">Two approaches to enhancing patient care and job satisfaction in primary care</a><p>Hawkins. Letter, <i>New Zealand Medical Journal</i>, 2023</p></div>
+<div class="item"><a href="https://doi.org/10.1071/HC21126" target="_blank" rel="noopener">Let’s focus on obesity New Zealand!</a><p>Hawkins. <i>Journal of Primary Health Care</i>, 2021</p></div>
+<div class="item"><a href="https://doi.org/10.1071/HC20129" target="_blank" rel="noopener">Were warriors once low carb? Commentary on New Zealand Māori nutrition and anthropometrics over the last 150 years</a><p>Hawkins. <i>Journal of Primary Health Care</i>, 2021</p></div>
+<div class="item"><a href="https://doi.org/10.1071/HC19078" target="_blank" rel="noopener">Pork scratchings, cheese and kaimoana: a general practitioner’s commentary on low carbohydrate, healthy fat eating</a><p>Hawkins. <i>Journal of Primary Health Care</i>, 2019</p></div>
+</div>
+</section>
+
+<section class="view sub" id="interviews">
+<nav class="tabs" aria-label="About me"><a href="#about">My story</a><a href="#publications">Publications</a><a href="#interviews" aria-current="page">Interviews</a><a href="#talks">Talks</a></nav>
+<h1 tabindex="-1">Interviews</h1>
+<p class="intro">Podcasts and press about low-carbohydrate medicine and the book.</p>
+<div class="works">
+<div class="item"><a href="https://www.prolongevity.co.uk/the-food-fix-why-we-cannot-drug-our-way-out-of-the-type-2-diabetes-pandemic/" target="_blank" rel="noopener">Why we cannot drug our way out of the type 2 diabetes pandemic</a><p>The ProLongevity Podcast with Dr Graham Phillips, June 2026</p></div>
+<div class="item"><a href="https://www.goodfellowunit.org/podcast/low-carb-diets" target="_blank" rel="noopener">Low carb diets</a><p>Goodfellow Unit podcast for health professionals, with Caryn Zinn, August 2024. 29 minutes</p></div>
+<div class="item"><a href="https://podcast.mikkiwilliden.com/268" target="_blank" rel="noopener">Using low carbohydrate diets in general practice</a><p>Mikkipedia with Mikki Williden, June 2024. 62 minutes</p></div>
+<div class="item"><a href="https://www.nzdoctor.co.nz/article/news/auckland-gp-reports-success-taupo-anti-type-2-diabetes-diet" target="_blank" rel="noopener">Auckland GP reports success with Taupō anti-type 2 diabetes diet</a><p>News article, <i>New Zealand Doctor</i>, March 2020</p></div>
+</div>
+</section>
+
+<section class="view sub" id="talks">
+<nav class="tabs" aria-label="About me"><a href="#about">My story</a><a href="#publications">Publications</a><a href="#interviews">Interviews</a><a href="#talks" aria-current="page">Talks</a></nav>
+<h1 tabindex="-1">Talks</h1>
+<p class="intro">Conferences, clinical meetings and panels.</p>
+<div class="works">
+<div class="item"><a href="https://metabolichealthnz.org/event/metabolic-health-summit/" target="_blank" rel="noopener">Metabolic Health NZ Summit 2026</a><p>“The Food Fix”, AUT North Campus, Auckland, 13 and 14 November 2026</p></div>
+<div class="item"><a href="https://lowcarbdownunder.com.au/events/low-carb-sydney-2026/" target="_blank" rel="noopener">Low Carb Sydney 2026</a><p>“The Food Fix”, Low Carb Down Under, Parramatta, 17 October 2026</p></div>
+<div class="item"><a href="https://amhs.org.au/grand-rounds/" target="_blank" rel="noopener">AMHS Grand Round</a><p>“Metabolic health case studies”, Australasian Metabolic Health Society, online, 23 September 2026</p></div>
+<div class="item"><a href="https://metabolichealthnz.org/event/wholenz-hui/" target="_blank" rel="noopener">WholeNZ Hui</a><p>Panellist, “Diabetes care from a GP’s perspective”, AUT, Auckland, 10 February 2024</p></div>
+</div>
+</section>
+
 </main>
 
 <footer class="small">
@@ -215,18 +268,19 @@ footer p:first-child{flex:1 1 460px;max-width:58em}
 
 <script>
 {
-const views=[...document.querySelectorAll('.view')],links=[...document.querySelectorAll('nav a')];
+const views=[...document.querySelectorAll('.view')],links=[...document.querySelectorAll('header nav a')];
 const show=move=>{
   const id=location.hash.slice(1),v=views.find(x=>x.id===id)||views[0];
   views.forEach(x=>x.classList.toggle('on',x===v));
-  links.forEach(a=>a.hash==='#'+v.id?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+  const top=v.classList.contains('sub')?'about':v.id;
+  links.forEach(a=>a.hash==='#'+top?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
   document.body.dataset.v=v.id;
   if(move){scrollTo(0,0);v.querySelector('h1').focus({preventScroll:true})}
 };
 // GoatCounter counts the first page itself; this counts each page opened from the menu
 addEventListener('hashchange',()=>{
   show(true);
-  window.goatcounter?.count?.({path:'/'+(document.body.dataset.v==='home'?'':document.body.dataset.v),title:document.querySelector('nav a[aria-current]').textContent});
+  window.goatcounter?.count?.({path:'/'+(document.body.dataset.v==='home'?'':document.body.dataset.v),title:document.querySelector('.view.on h1').innerText.replace(/\s+/g,' ')});
 });
 show(false);
 }
