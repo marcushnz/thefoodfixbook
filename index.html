@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Food Fix by Dr Marcus Hawkins</title>
+<meta name="description" content="The Food Fix by Dr Marcus Hawkins, a New Zealand GP: why carbohydrates are making us sick and how to change that. In paperback, hardcover, e-book and audiobook.">
+<link rel="canonical" href="https://thefoodfixbook.com/">
+<meta property="og:type" content="book">
+<meta property="og:title" content="The Food Fix by Dr Marcus Hawkins">
+<meta property="og:description" content="Why carbohydrates are making us sick and how to change that.">
+<meta property="og:url" content="https://thefoodfixbook.com/">
+<meta property="og:image" content="https://thefoodfixbook.com/cover.jpg">
+<link rel="icon" href="portrait.jpg">
+<style>
+@font-face{font-family:'Young Serif';src:url(young-serif.woff2) format('woff2');font-display:swap}
+@font-face{font-family:'Nunito Sans';font-weight:400;src:url(nunito-400.woff2) format('woff2');font-display:swap}
+@font-face{font-family:'Nunito Sans';font-weight:400;src:url(nunito-ext-400.woff2) format('woff2');font-display:swap;unicode-range:U+0100-02BA}
+@font-face{font-family:'Nunito Sans';font-weight:600;src:url(nunito-600.woff2) format('woff2');font-display:swap}
+@font-face{font-family:'Nunito Sans';font-weight:700;src:url(nunito-700.woff2) format('woff2');font-display:swap}
+:root{color-scheme:dark;--bg:#2c3e52;--ink:#f6f7f5;--soft:#cad3db;--lemon:#f3da7a;--rule:#5c7086}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:var(--bg);color:var(--ink);font:19px/1.55 'Nunito Sans',system-ui,sans-serif}
+header,main,footer{width:100%;max-width:1180px;margin:0 auto;padding-inline:clamp(18px,3vw,32px)}
+h1,h2,.lead,.brand{font-family:'Young Serif',Georgia,serif;font-weight:400}
+h1{margin:0;font-size:clamp(38px,4.4vw,60px);line-height:1.08;letter-spacing:-.01em;color:var(--lemon);text-wrap:balance}
+h1:focus{outline:none}
+h2,p{margin:0;text-wrap:pretty}
+img{display:block;height:auto}
+a{color:inherit;text-underline-offset:5px}
+a:hover{opacity:.85}
+a:focus-visible{outline:3px solid var(--lemon);outline-offset:4px}
+.small{font-size:15px;color:var(--soft)}
+
+header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px 40px;padding-block:16px 8px}
+.brand{display:flex;align-items:center;gap:14px;min-height:56px;font-size:22px;text-decoration:none}
+.brand img{width:56px;height:56px;border-radius:50%}
+[data-v=home] .brand img,[data-v=about] .brand img{display:none}
+nav{display:flex;flex-wrap:wrap;gap:0 30px}
+nav a{padding:10px 0;font-size:18px;font-weight:600;text-decoration:none;border-bottom:3px solid transparent}
+nav a[aria-current]{border-color:#f0d264}
+
+main{flex:1;display:flex;flex-direction:column;justify-content:center;padding-block:16px 24px}
+.js .view{display:none}
+.js .view.on{display:block}
+.view+.view{margin-top:80px}
+.js .view+.view{margin-top:0}
+.two{display:flex;flex-wrap:wrap;align-items:center;gap:36px 80px}
+.stack{display:flex;flex-direction:column;gap:20px;align-items:flex-start}
+.btn{display:inline-block;padding:14px 28px;border-radius:4px;background:var(--lemon);color:var(--bg);font-weight:700;text-decoration:none}
+.buy{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;width:100%;max-width:620px}
+.buy a{display:block;padding:11px 16px 12px;border-radius:4px;background:var(--lemon);color:var(--bg);font-size:16px;line-height:1.3;text-decoration:none}
+.buy b{display:block;font-size:18px}
+.item{border-top:1px solid var(--rule);padding:14px 0}
+
+.hello{flex:999 1 480px}
+.hello h1{font-size:clamp(36px,4.6vw,64px)}
+.hello p{max-width:34em}
+.face{width:168px;height:168px;border-radius:50%}
+.cover{flex:1 1 280px;max-width:350px;margin:0 auto;box-shadow:0 24px 48px rgba(12,20,30,.45)}
+
+.say{flex:1 1 380px}
+figure{flex:1.3 1 440px;margin:0;display:flex;flex-direction:column;gap:16px}
+.key{display:flex;flex-wrap:wrap;gap:8px 40px;font-size:16px;font-weight:600}
+.key span::before{content:"";display:inline-block;width:32px;height:4px;margin-right:12px;vertical-align:middle;background:var(--c)}
+figure svg{display:block;width:100%;height:360px}
+.axis{display:flex;justify-content:space-between}
+
+.pitch{flex:1 1 320px}
+.themes{flex:1.7 1 440px}
+.themes h2{font-size:24px;line-height:1.25;color:var(--lemon)}
+.themes p{font-size:18px;line-height:1.45}
+
+.intro{max-width:44em;margin:10px 0 32px}
+.formats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:32px 48px}
+.formats h2{font-size:30px;line-height:1.2;margin-bottom:8px}
+.formats h2+p{line-height:1.45;margin-bottom:18px}
+.item a{display:inline-block;padding:4px 0;font-size:21px;font-weight:700;color:var(--lemon)}
+.item a+p{font-size:17px;line-height:1.45}
+@media(min-width:1000px){.formats h2+p{min-height:88px}}
+
+.me{flex:1 1 260px;width:100%;max-width:300px;border-radius:50%}
+.bio{flex:2 1 480px}
+.lead{font-size:25px;line-height:1.4}
+.more{display:flex;flex-wrap:wrap;gap:0 32px;font-weight:700}
+.more a{padding:10px 0}
+
+footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 48px;padding-block:10px 20px;line-height:1.45}
+footer p:first-child{flex:1 1 460px;max-width:58em}
+@media(max-width:600px){body{font-size:18px}figure svg{height:280px}}
+</style>
+<script>document.documentElement.className='js'</script>
+</head>
+<body data-v="home">
+
+<header>
+<a class="brand" href="#home"><img src="portrait.jpg" alt="" width="1100" height="1100">The Food Fix</a>
+<nav aria-label="Main">
+<a href="#home">Home</a>
+<a href="#idea">The idea</a>
+<a href="#inside">Inside the book</a>
+<a href="#formats">Formats</a>
+<a href="#about">About me</a>
+</nav>
+</header>
+
+<main>
+
+<section class="view on" id="home">
+<div class="two">
+<div class="hello stack">
+<img class="face" src="portrait.jpg" width="1100" height="1100" alt="Impressionist-style portrait of Dr Marcus Hawkins, smiling, in a blue patterned shirt and a pendant on a dark cord">
+<h1 tabindex="-1">Hello, I’m Marcus.<br>I wrote The Food Fix.</h1>
+<p>It explains why carbohydrates are making us sick, and how to change that. I’m a GP in Auckland, and I’ve spent the last ten years helping patients cut the carbohydrate.</p>
+<div class="buy">
+<a href="https://www.amazon.com/dp/B0GZ51MGQ1" target="_blank" rel="noopener"><b>Paperback</b>From Amazon</a>
+<a href="https://www.amazon.com/dp/B0GZDGLW19" target="_blank" rel="noopener"><b>Hardcover</b>From Amazon</a>
+<a href="https://www.amazon.com/dp/B0GYDXXVQC" target="_blank" rel="noopener"><b>Kindle e-book</b>From Amazon</a>
+<a href="https://www.kobo.com/nz/en/ebook/the-food-fix-2" target="_blank" rel="noopener"><b>Kobo e-book</b>From Kobo</a>
+<a href="https://www.audible.com/pd/The-Food-Fix-Audiobook/B0HQC2NDPS" target="_blank" rel="noopener"><b>Audible audiobook</b>Digital voice</a>
+<a href="https://open.spotify.com/show/3BcSzagH5rVw5VU35jRLMh" target="_blank" rel="noopener"><b>Spotify audiobook</b>Digital voice</a>
+</div>
+</div>
+<img class="cover" src="cover.jpg" width="1000" height="1609" alt="Book cover: The Food Fix, Why carbohydrates are making us sick and how to change that, by Dr Marcus Hawkins BM BS FRNZCGP">
+</div>
+</section>
+
+<section class="view" id="idea">
+<div class="two">
+<div class="say stack">
+<h1 tabindex="-1">Think about breakfast</h1>
+<p>Toast, cereal and juice break down to glucose, and insulin rises to clear it. Eggs and avocado ask far less of the body.</p>
+<p>Repeat the first morning for years and, I argue, insulin resistance follows: a root shared by type 2 diabetes, obesity, fatty liver and heart disease.</p>
+<p>That’s where the book begins.</p>
+<a class="btn" href="#inside">See inside the book</a>
+</div>
+<figure>
+<div class="key"><span style="--c:#f3da7a">Toast, cereal and juice</span><span style="--c:#fff">Eggs and avocado</span></div>
+<svg role="img" aria-label="Illustrative blood glucose curves. After toast, cereal and juice the line climbs steeply, then dips below where it began. After eggs and avocado it stays almost level." viewBox="0 0 1200 320" preserveAspectRatio="none" fill="none" stroke-width="4">
+<path d="M0 230 C90 230 130 220 190 130 C240 55 280 26 335 26 C430 26 480 150 570 222 C650 284 730 280 810 256 C900 230 1000 230 1200 230 L1200 318 L0 318 Z" fill="#f3da7a" fill-opacity=".2"/>
+<path d="M0 230 C90 230 130 220 190 130 C240 55 280 26 335 26 C430 26 480 150 570 222 C650 284 730 280 810 256 C900 230 1000 230 1200 230" stroke="#f3da7a" vector-effect="non-scaling-stroke"/>
+<path d="M0 230 C140 230 220 206 340 204 C480 202 600 226 760 229 C900 231 1050 230 1200 230" stroke="#fff" vector-effect="non-scaling-stroke"/>
+</svg>
+<div class="axis small"><span>Breakfast</span><span>Mid-morning</span><span>Lunch</span></div>
+<figcaption class="small">Blood glucose, drawn to illustrate the idea. Not patient data; individual responses vary.</figcaption>
+</figure>
+</div>
+</section>
+
+<section class="view" id="inside">
+<div class="two">
+<div class="pitch stack">
+<h1 tabindex="-1">It’s not a diet book</h1>
+<p>Fifteen chapters on what the evidence says, why advice has been slow to follow it, and what to do at your own table.</p>
+<div class="buy">
+<a href="https://www.amazon.com/dp/B0GZ51MGQ1" target="_blank" rel="noopener"><b>Paperback</b>From Amazon</a>
+<a href="https://www.amazon.com/dp/B0GZDGLW19" target="_blank" rel="noopener"><b>Hardcover</b>From Amazon</a>
+<a href="https://www.amazon.com/dp/B0GYDXXVQC" target="_blank" rel="noopener"><b>Kindle e-book</b>From Amazon</a>
+<a href="https://www.kobo.com/nz/en/ebook/the-food-fix-2" target="_blank" rel="noopener"><b>Kobo e-book</b>From Kobo</a>
+<a href="https://www.audible.com/pd/The-Food-Fix-Audiobook/B0HQC2NDPS" target="_blank" rel="noopener"><b>Audible audiobook</b>Digital voice</a>
+<a href="https://open.spotify.com/show/3BcSzagH5rVw5VU35jRLMh" target="_blank" rel="noopener"><b>Spotify audiobook</b>Digital voice</a>
+</div>
+</div>
+<div class="themes">
+<div class="item"><h2>One root, many diagnoses</h2><p>How insulin resistance links conditions that are usually treated one at a time.</p></div>
+<div class="item"><h2>The evidence, from trials to general practice</h2><p>Randomised trials, systematic reviews and real-world audits from New Zealand clinics.</p></div>
+<div class="item"><h2>Food before the flour and sugar</h2><p>Māori and Pacific health, seen as the loss of traditional food rather than genetic destiny.</p></div>
+<div class="item"><h2>Why the guidelines lag</h2><p>What keeps official advice in place after the research has moved on.</p></div>
+<div class="item"><h2>Starting, and keeping going</h2><p>A practical guide to the first steps, tracking your progress and making the change last.</p></div>
+</div>
+</div>
+</section>
+
+<section class="view" id="formats">
+<h1 tabindex="-1">Which format suits you?</h1>
+<p class="intro">There are six ways to get The Food Fix. Pick how you like to read, then follow the link to the shop.</p>
+<div class="formats">
+<div>
+<h2>Print</h2><p>A real book to hold, about 113 pages. Good for making notes or lending to someone.</p>
+<div class="item"><a href="https://www.amazon.com/dp/B0GZ51MGQ1" target="_blank" rel="noopener">Paperback</a><p>Sold by Amazon and posted to you. The lighter, lower-priced copy.</p></div>
+<div class="item"><a href="https://www.amazon.com/dp/B0GZDGLW19" target="_blank" rel="noopener">Hardcover</a><p>Also from Amazon. A sturdier copy to keep or give as a gift.</p></div>
+</div>
+<div>
+<h2>E-book</h2><p>Read it on a screen within minutes of buying. You don’t need a special device.</p>
+<div class="item"><a href="https://www.amazon.com/dp/B0GYDXXVQC" target="_blank" rel="noopener">Kindle</a><p>For a Kindle, or the free Kindle app on your phone, tablet or computer.</p></div>
+<div class="item"><a href="https://www.kobo.com/nz/en/ebook/the-food-fix-2" target="_blank" rel="noopener">Kobo</a><p>For a Kobo eReader, or the free Kobo Books app on your phone or tablet.</p></div>
+</div>
+<div>
+<h2>Audiobook</h2><p>About five hours of listening, for the car or a walk. It’s read by a digital voice, not by me.</p>
+<div class="item"><a href="https://www.audible.com/pd/The-Food-Fix-Audiobook/B0HQC2NDPS" target="_blank" rel="noopener">Audible</a><p>Amazon’s audiobook service. Listen in the Audible app.</p></div>
+<div class="item"><a href="https://open.spotify.com/show/3BcSzagH5rVw5VU35jRLMh" target="_blank" rel="noopener">Spotify</a><p>Listen in the Spotify app. You don’t need Premium to buy an audiobook on its website.</p></div>
+</div>
+</div>
+</section>
+
+<section class="view" id="about">
+<div class="two">
+<img class="me" src="portrait.jpg" width="1100" height="1100" alt="Impressionist-style portrait of Dr Marcus Hawkins">
+<div class="bio stack">
+<h1 tabindex="-1">A bit about me</h1>
+<p class="lead">I spent thirty years practising conventional medicine, and the last ten helping patients cut the carbohydrate.</p>
+<p>I’m a Fellow of the Royal New Zealand College of General Practitioners. I trained at the University of Nottingham, and I’ve published peer-reviewed research on low-carbohydrate nutrition in primary care.</p>
+<p>I also run Low Carb Doctor, a Facebook community of more than 10,000 people. Come and join us.</p>
+<div class="more"><a href="https://www.facebook.com/groups/311306182986587" target="_blank" rel="noopener">Join the community</a><a href="https://lowcarbdoctor.substack.com" target="_blank" rel="noopener">Read my Substack</a></div>
+</div>
+</div>
+</section>
+
+</main>
+
+<footer class="small">
+<p>This page and the book offer general information, not personal medical advice. If you take medicine for diabetes or blood pressure, talk to your doctor before cutting carbohydrate, because your doses may need to change.</p>
+<p>© 2026 Marcus Hawkins</p>
+</footer>
+
+<script>
+{
+const views=[...document.querySelectorAll('.view')],links=[...document.querySelectorAll('nav a')];
+const show=move=>{
+  const id=location.hash.slice(1),v=views.find(x=>x.id===id)||views[0];
+  views.forEach(x=>x.classList.toggle('on',x===v));
+  links.forEach(a=>a.hash==='#'+v.id?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+  document.body.dataset.v=v.id;
+  if(move){scrollTo(0,0);v.querySelector('h1').focus({preventScroll:true})}
+};
+addEventListener('hashchange',()=>show(true));
+show(false);
+}
+</script>
+</body>
+</html>
