@@ -57,6 +57,12 @@ main{flex:1;display:flex;flex-direction:column;justify-content:center;padding-bl
 .hello h1{font-size:clamp(36px,4.6vw,64px)}
 .hello p{max-width:34em}
 .face{width:168px;height:168px;border-radius:50%}
+.meet{display:flex;align-items:center;gap:20px 36px}
+.meet .face{flex:none}
+.watch{display:flex;align-items:center;gap:18px;font-size:17px;line-height:1.4;text-decoration:none}
+.watch svg{flex:none}
+.watch b{display:block;font-size:21px;color:var(--lemon);text-decoration:underline;text-decoration-thickness:2px}
+@media(max-width:600px){.meet{gap:20px}.meet .face{width:136px;height:136px}.watch{flex-direction:column;align-items:flex-start;gap:8px;font-size:16px}.watch svg{width:44px;height:44px}.watch b{font-size:19px}}
 .cover{flex:1 1 280px;max-width:350px;margin:0 auto;box-shadow:0 24px 48px rgba(12,20,30,.45)}
 
 .say{flex:1 1 380px}
@@ -122,7 +128,12 @@ footer p:first-child{flex:1 1 460px;max-width:58em}
 <section class="view on" id="home">
 <div class="two">
 <div class="hello stack">
+<div class="meet">
 <img class="face" src="portrait.jpg" width="1100" height="1100" alt="Impressionist-style portrait of Dr Marcus Hawkins, smiling, in a blue patterned shirt and a pendant on a dark cord">
+<a class="watch" href="https://www.youtube.com/watch?v=J-eCXjIAXQE" data-goatcounter-click="watch-sydney-talk-home" data-goatcounter-title="Watch Sydney talk (home page)" target="_blank" rel="noopener">
+<svg viewBox="0 0 56 56" width="56" height="56" aria-hidden="true"><circle cx="28" cy="28" r="28" fill="#f3da7a"/><path d="M22 17.5v21L40 28z" fill="#2c3e52"/></svg>
+<span><b>Watch my talk</b>Low Carb Sydney 2026, on YouTube</span></a>
+</div>
 <h1 tabindex="-1">Hello, I’m Marcus.<br>I wrote The Food Fix.</h1>
 <p>It explains why carbohydrates are making us sick, and how to change that. I’m a GP in Auckland, and I’ve spent the last ten years helping patients cut the carbohydrate.</p>
 <div class="buy">
